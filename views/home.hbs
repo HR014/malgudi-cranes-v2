@@ -1,0 +1,313 @@
+<!-- ═══════════════════════════════════════════════════ HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-grid-overlay"></div>
+  </div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Est. 2003 · Bhosari MIDC, Pune
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line">Engineering</span>
+        <span class="title-line accent">Excellence</span>
+        <span class="title-line">In Every Lift</span>
+      </h1>
+      <p class="hero-subtitle">
+        Manufacturer of precision EOT Cranes, Jib Cranes, Gantry Cranes & Material Handling Equipment.
+        Trusted by 500+ industries across India.
+      </p>
+      <div class="hero-actions">
+        <a href="/products" class="btn btn-primary btn-lg">
+          <i class="fas fa-layer-group"></i> Explore Products
+        </a>
+        <a href="/get-quote" class="btn btn-outline btn-lg">
+          <i class="fas fa-file-invoice"></i> Get Free Quote
+        </a>
+      </div>
+      <div class="hero-quick-specs">
+        <div class="spec-item">
+          <span class="spec-value">60 MT</span>
+          <span class="spec-label">Max Capacity</span>
+        </div>
+        <div class="spec-divider"></div>
+        <div class="spec-item">
+          <span class="spec-value">38m</span>
+          <span class="spec-label">Max Span</span>
+        </div>
+        <div class="spec-divider"></div>
+        <div class="spec-item">
+          <span class="spec-value">IS Std</span>
+          <span class="spec-label">Certified</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-crane-graphic">
+        <svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" class="crane-svg">
+          <!-- Crane structure -->
+          <defs>
+            <linearGradient id="girderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color:#E8A020;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#f0b840;stop-opacity:1" />
+            </linearGradient>
+            <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" style="stop-color:#2a3a5c;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#1a2540;stop-opacity:1" />
+            </linearGradient>
+            <filter id="glow">
+              <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+              <feMerge>
+                <feMergeNode in="coloredBlur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+
+          <!-- Rail tracks -->
+          <rect x="20" y="60" width="440" height="12" rx="6" fill="url(#girderGrad)" filter="url(#glow)"/>
+          <rect x="20" y="288" width="440" height="12" rx="6" fill="url(#girderGrad)"/>
+
+          <!-- End carriages -->
+          <rect x="20" y="42" width="60" height="28" rx="4" fill="url(#bodyGrad)" stroke="#E8A020" stroke-width="2"/>
+          <rect x="400" y="42" width="60" height="28" rx="4" fill="url(#bodyGrad)" stroke="#E8A020" stroke-width="2"/>
+          <!-- Wheels -->
+          <circle cx="38" cy="60" r="6" fill="#E8A020"/>
+          <circle cx="62" cy="60" r="6" fill="#E8A020"/>
+          <circle cx="418" cy="60" r="6" fill="#E8A020"/>
+          <circle cx="442" cy="60" r="6" fill="#E8A020"/>
+
+          <!-- Girder body -->
+          <rect x="80" y="52" width="320" height="20" rx="3" fill="url(#bodyGrad)" stroke="#E8A020" stroke-width="1.5"/>
+          <!-- Girder stiffeners -->
+          <line x1="130" y1="52" x2="130" y2="72" stroke="#E8A020" stroke-width="1" opacity="0.5"/>
+          <line x1="180" y1="52" x2="180" y2="72" stroke="#E8A020" stroke-width="1" opacity="0.5"/>
+          <line x1="240" y1="52" x2="240" y2="72" stroke="#E8A020" stroke-width="1" opacity="0.5"/>
+          <line x1="300" y1="52" x2="300" y2="72" stroke="#E8A020" stroke-width="1" opacity="0.5"/>
+          <line x1="350" y1="52" x2="350" y2="72" stroke="#E8A020" stroke-width="1" opacity="0.5"/>
+
+          <!-- Crab/trolley -->
+          <rect x="200" y="72" width="80" height="30" rx="4" fill="#E8A020"/>
+          <circle cx="218" cy="72" r="7" fill="#1a2540" stroke="#E8A020" stroke-width="2"/>
+          <circle cx="262" cy="72" r="7" fill="#1a2540" stroke="#E8A020" stroke-width="2"/>
+
+          <!-- Hoist body -->
+          <rect x="218" y="102" width="44" height="36" rx="4" fill="url(#bodyGrad)" stroke="#E8A020" stroke-width="2"/>
+          <circle cx="240" cy="120" r="12" fill="#E8A020" opacity="0.2" stroke="#E8A020" stroke-width="1"/>
+          <circle cx="240" cy="120" r="6" fill="#E8A020"/>
+
+          <!-- Wire rope -->
+          <line x1="240" y1="138" x2="240" y2="230" stroke="#E8A020" stroke-width="2" stroke-dasharray="4,2"/>
+
+          <!-- Hook assembly -->
+          <rect x="224" y="230" width="32" height="14" rx="3" fill="url(#bodyGrad)" stroke="#E8A020" stroke-width="1.5"/>
+          <path d="M 240 244 Q 252 260 240 268 Q 228 276 228 268" stroke="#E8A020" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <circle cx="240" cy="244" r="3" fill="#E8A020"/>
+
+          <!-- Load block -->
+          <rect x="196" y="290" width="88" height="50" rx="5" fill="url(#bodyGrad)" stroke="#E8A020" stroke-width="2"/>
+          <line x1="220" y1="290" x2="230" y2="268" stroke="#E8A020" stroke-width="2"/>
+          <line x1="260" y1="290" x2="250" y2="268" stroke="#E8A020" stroke-width="2"/>
+          <text x="240" y="321" text-anchor="middle" fill="#E8A020" font-size="11" font-family="Barlow Condensed, sans-serif" font-weight="700">LOAD</text>
+
+          <!-- Animated glow pulse -->
+          <circle cx="240" cy="120" r="20" fill="none" stroke="#E8A020" stroke-width="1" opacity="0.3" class="pulse-ring"/>
+
+          <!-- Supporting columns for EOT look -->
+          <rect x="20" y="60" width="8" height="240" rx="3" fill="url(#bodyGrad)" stroke="#E8A020" stroke-width="1"/>
+          <rect x="452" y="60" width="8" height="240" rx="3" fill="url(#bodyGrad)" stroke="#E8A020" stroke-width="1"/>
+
+          <!-- Floor line -->
+          <line x1="0" y1="300" x2="480" y2="300" stroke="#E8A020" stroke-width="1" opacity="0.2"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════ STATS -->
+<section class="stats-section">
+  <div class="container">
+    <div class="stats-grid">
+      {{#each stats}}
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="{{@index}}00">
+        <div class="stat-value">{{value}}</div>
+        <div class="stat-label">{{label}}</div>
+      </div>
+      {{/each}}
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════ ABOUT STRIP -->
+<section class="about-strip">
+  <div class="container">
+    <div class="about-strip-inner">
+      <div class="about-strip-text">
+        <div class="section-eyebrow">About Malgudi Cranes</div>
+        <h2>Crane Manufacturer You Can Trust</h2>
+        <p>Established in 2003 at Bhosari MIDC, Pune, Malgudi Cranes & Components has grown to become a trusted name in material handling equipment. Under the leadership of Managing Director Mr. Mallesh B.K., we deliver quality-first crane solutions for diverse industrial needs.</p>
+        <ul class="check-list">
+          <li><i class="fas fa-check-circle"></i> ISO 9001:2015 Certified Manufacturing</li>
+          <li><i class="fas fa-check-circle"></i> IS Standard Compliant (IS 807, IS 3177, IS 4137)</li>
+          <li><i class="fas fa-check-circle"></i> Authorized CarlStahl Channel Partner</li>
+          <li><i class="fas fa-check-circle"></i> Custom-Built Solutions for Every Industry</li>
+        </ul>
+        <a href="/about" class="btn btn-outline">Learn More About Us <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="about-strip-visual">
+        <div class="about-image-card">
+          <div class="about-img-placeholder">
+            <div class="placeholder-inner">
+              <i class="fas fa-industry"></i>
+              <span>State-of-the-Art<br/>Manufacturing Facility</span>
+              <span class="placeholder-location"><i class="fas fa-map-marker-alt"></i> Bhosari MIDC, Pune</span>
+            </div>
+          </div>
+          <div class="about-badge-card">
+            <i class="fas fa-award"></i>
+            <div>
+              <strong>20+ Years</strong>
+              <span>Industry Excellence</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════ PRODUCTS -->
+<section class="products-section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Our Product Range</div>
+      <h2>Built for Your Industry</h2>
+      <p>From light workstation cranes to heavy-duty double girder EOT cranes — we manufacture the right lifting solution for your specific requirements.</p>
+    </div>
+    <div class="products-grid">
+      {{#each products}}
+      <a href="/products/{{slug}}" class="product-card">
+        <div class="product-card-header">
+          <span class="product-icon">{{icon}}</span>
+          {{#if badge}}<span class="product-badge">{{badge}}</span>{{/if}}
+        </div>
+        <div class="product-card-body">
+          <div class="product-category">{{category}}</div>
+          <h3>{{name}}</h3>
+          <p>{{description}}</p>
+        </div>
+        <div class="product-card-specs">
+          <div class="spec-row">
+            <span class="spec-key"><i class="fas fa-weight-hanging"></i> Capacity</span>
+            <span class="spec-val">{{capacity}}</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key"><i class="fas fa-ruler-horizontal"></i> Span</span>
+            <span class="spec-val">{{span}}</span>
+          </div>
+        </div>
+        <div class="product-card-footer">
+          <span class="card-link">View Details <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </a>
+      {{/each}}
+    </div>
+    <div class="section-cta">
+      <a href="/products" class="btn btn-primary btn-lg">View All Products <i class="fas fa-layer-group"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════ WHY CHOOSE US -->
+<section class="why-section">
+  <div class="container">
+    <div class="section-header light">
+      <div class="section-eyebrow">Why Choose Us</div>
+      <h2>The Malgudi Advantage</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-medal"></i></div>
+        <h3>Quality First</h3>
+        <p>Every crane manufactured to IS 807, IS 3177 and IS 4137 standards with rigorous quality checks at every stage.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-drafting-compass"></i></div>
+        <h3>Custom Engineering</h3>
+        <p>Each crane is designed and engineered to your exact specifications — capacity, span, environment, and duty cycle.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-tools"></i></div>
+        <h3>End-to-End Service</h3>
+        <p>From design to manufacture to installation and after-sales support — we're with you throughout the lifecycle.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-microchip"></i></div>
+        <h3>Modern Technology</h3>
+        <p>PLC-controlled automation, variable frequency drives and IoT-ready systems for smart factory integration.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-handshake"></i></div>
+        <h3>Trusted Partner</h3>
+        <p>Authorized CarlStahl channel partner with proven track record of 500+ successful installations across India.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-clock"></i></div>
+        <h3>On-Time Delivery</h3>
+        <p>Firm commitment to delivery schedules backed by state-of-the-art manufacturing facilities and experienced team.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════ TESTIMONIALS -->
+<section class="testimonials-section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Client Testimonials</div>
+      <h2>What Our Clients Say</h2>
+    </div>
+    <div class="testimonials-grid">
+      {{#each testimonials}}
+      <div class="testimonial-card">
+        <div class="testimonial-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <span class="star-rating">5.0</span>
+        </div>
+        <blockquote>{{text}}</blockquote>
+        <div class="testimonial-author">
+          <div class="author-avatar">{{name.[0]}}</div>
+          <div class="author-info">
+            <strong>{{name}}</strong>
+            <span>{{company}}</span>
+          </div>
+        </div>
+      </div>
+      {{/each}}
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════ CTA BAND -->
+<section class="cta-band">
+  <div class="container">
+    <div class="cta-band-inner">
+      <div class="cta-band-text">
+        <h2>Ready to Lift Your Operations?</h2>
+        <p>Get a detailed quote tailored to your specific requirements within 2 business days.</p>
+      </div>
+      <div class="cta-band-actions">
+        <a href="/get-quote" class="btn btn-primary btn-lg">Get Free Quote</a>
+        <a href="/contact" class="btn btn-ghost btn-lg">Talk to an Expert</a>
+      </div>
+    </div>
+  </div>
+</section>

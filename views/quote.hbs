@@ -1,0 +1,149 @@
+<!-- Page Header -->
+<section class="page-header">
+  <div class="container">
+    <div class="page-header-inner">
+      <div class="breadcrumb">
+        <a href="/">Home</a> <i class="fas fa-chevron-right"></i> <span>Get Free Quote</span>
+      </div>
+      <h1>Request a Free Quote</h1>
+      <p>Fill in the details below and our team will send you a detailed, customised quote within 2 business days.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Quote Form Section -->
+<section class="quote-section">
+  <div class="container">
+    <div class="quote-grid">
+
+      <!-- Left: Form -->
+      <div class="quote-form-panel">
+        <div id="quote-success" class="alert alert-success" style="display:none">
+          <i class="fas fa-check-circle"></i>
+          <div>
+            <strong>Quote Request Submitted!</strong>
+            <p id="quote-id-msg">Our team will send you a detailed quote within 2 business days.</p>
+          </div>
+        </div>
+        <div id="quote-error" class="alert alert-error" style="display:none">
+          <i class="fas fa-exclamation-circle"></i>
+          <div><strong>Please fix the errors below and try again.</strong></div>
+        </div>
+
+        <form id="quote-form" class="contact-form" novalidate>
+          <h3 class="form-section-title"><i class="fas fa-user"></i> Contact Details</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="q-name">Full Name *</label>
+              <input type="text" id="q-name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="q-company">Company Name *</label>
+              <input type="text" id="q-company" name="company" placeholder="Your company" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="q-email">Email Address *</label>
+              <input type="email" id="q-email" name="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="q-phone">Phone Number *</label>
+              <input type="tel" id="q-phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+            </div>
+          </div>
+
+          <h3 class="form-section-title"><i class="fas fa-cog"></i> Crane Specifications</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="q-product">Product Type *</label>
+              <select id="q-product" name="productType" required>
+                <option value="">Select crane type</option>
+                {{#each products}}
+                <option value="{{name}}">{{name}}</option>
+                {{/each}}
+                <option value="Custom / Not Sure">Custom / Not Sure</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="q-capacity">Required Capacity (MT) *</label>
+              <input type="text" id="q-capacity" name="capacity" placeholder="e.g. 5 MT, 10 MT" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="q-span">Span Required (meters) *</label>
+              <input type="text" id="q-span" name="span" placeholder="e.g. 15m, 20m" required />
+            </div>
+            <div class="form-group">
+              <label for="q-liftHeight">Lift Height (meters)</label>
+              <input type="text" id="q-liftHeight" name="liftHeight" placeholder="e.g. 6m, 10m" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="q-dutyClass">Duty Class</label>
+              <select id="q-dutyClass" name="dutyClass">
+                <option value="">Select duty class</option>
+                <option value="M1 - Light Duty">M1 - Light Duty</option>
+                <option value="M2 - Light Duty">M2 - Light Duty</option>
+                <option value="M3 - Medium Duty">M3 - Medium Duty</option>
+                <option value="M4 - Medium Duty">M4 - Medium Duty</option>
+                <option value="M5 - Heavy Duty">M5 - Heavy Duty</option>
+                <option value="M6 - Very Heavy Duty">M6 - Very Heavy Duty</option>
+                <option value="Not Sure">Not Sure</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="q-application">Application / Industry</label>
+              <input type="text" id="q-application" name="application" placeholder="e.g. Automobile, Steel, Pharma" />
+            </div>
+          </div>
+
+          <h3 class="form-section-title"><i class="fas fa-info-circle"></i> Additional Information</h3>
+          <div class="form-group">
+            <label for="q-notes">Special Requirements / Notes</label>
+            <textarea id="q-notes" name="notes" rows="4" placeholder="Any special requirements, environment conditions, indoor/outdoor use, automation needs, etc."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="quote-submit-btn">
+            <span class="btn-text"><i class="fas fa-paper-plane"></i> Submit Quote Request</span>
+            <span class="btn-loading" style="display:none"><i class="fas fa-spinner fa-spin"></i> Submitting...</span>
+          </button>
+          <p class="form-disclaimer"><i class="fas fa-lock"></i> Your information is secure and will never be shared.</p>
+        </form>
+      </div>
+
+      <!-- Right: Info Panel -->
+      <div class="quote-info-panel">
+        <div class="quote-info-card">
+          <h3><i class="fas fa-clock"></i> Quick Turnaround</h3>
+          <p>Receive a detailed, itemized quote within <strong>2 business days</strong> of submission.</p>
+        </div>
+        <div class="quote-info-card">
+          <h3><i class="fas fa-drafting-compass"></i> Custom Engineering</h3>
+          <p>Every quote includes a <strong>custom engineering analysis</strong> for your specific application and environment.</p>
+        </div>
+        <div class="quote-info-card">
+          <h3><i class="fas fa-rupee-sign"></i> Transparent Pricing</h3>
+          <p>No hidden charges. All quotes include material, fabrication, testing, delivery, and installation costs.</p>
+        </div>
+        <div class="quote-info-card">
+          <h3><i class="fas fa-headset"></i> Dedicated Support</h3>
+          <p>A dedicated project engineer will be assigned to your inquiry for end-to-end support.</p>
+        </div>
+
+        <div class="quote-contact-alt">
+          <h4>Prefer to Talk?</h4>
+          <p>Call us directly for immediate assistance:</p>
+          <a href="tel:+919876543210" class="btn btn-outline btn-block">
+            <i class="fas fa-phone-alt"></i> +91 98765 43210
+          </a>
+          <a href="mailto:sales@malgudicranes.com" class="btn btn-outline btn-block mt-sm">
+            <i class="fas fa-envelope"></i> sales@malgudicranes.com
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

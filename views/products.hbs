@@ -1,0 +1,123 @@
+<!-- Page Header -->
+<section class="page-header">
+  <div class="container">
+    <div class="page-header-inner">
+      <div class="breadcrumb">
+        <a href="/">Home</a> <i class="fas fa-chevron-right"></i> <span>Products</span>
+      </div>
+      <h1>Our Product Range</h1>
+      <p>Complete material handling solutions — engineered to IS standards, built for Indian industry.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Filter Bar -->
+<section class="filter-bar">
+  <div class="container">
+    <div class="filter-bar-inner">
+      <span class="filter-label"><i class="fas fa-filter"></i> Filter by:</span>
+      <div class="filter-tabs">
+        <a href="/products" class="filter-tab {{#if (eq activeCategory 'all')}}active{{/if}}">All Products</a>
+        <a href="/products?category=EOT" class="filter-tab {{#if (eq activeCategory 'EOT')}}active{{/if}}">EOT Cranes</a>
+        <a href="/products?category=Jib" class="filter-tab {{#if (eq activeCategory 'Jib')}}active{{/if}}">Jib Cranes</a>
+        <a href="/products?category=Gantry" class="filter-tab {{#if (eq activeCategory 'Gantry')}}active{{/if}}">Gantry Cranes</a>
+        <a href="/products?category=Monorail" class="filter-tab {{#if (eq activeCategory 'Monorail')}}active{{/if}}">Monorail</a>
+        <a href="/products?category=Hoists" class="filter-tab {{#if (eq activeCategory 'Hoists')}}active{{/if}}">Hoists</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Products Grid -->
+<section class="products-list-section">
+  <div class="container">
+    {{#if products.length}}
+    <div class="products-grid products-grid-large">
+      {{#each products}}
+      <a href="/products/{{slug}}" class="product-card product-card-large">
+        <div class="product-card-header">
+          <span class="product-icon">{{icon}}</span>
+          {{#if badge}}<span class="product-badge">{{badge}}</span>{{/if}}
+        </div>
+        <div class="product-card-body">
+          <div class="product-category">{{category}}</div>
+          <h3>{{name}}</h3>
+          <p>{{description}}</p>
+          <ul class="product-features-list">
+            {{#each features}}
+            <li><i class="fas fa-check"></i> {{this}}</li>
+            {{/each}}
+          </ul>
+        </div>
+        <div class="product-card-specs">
+          <div class="spec-row">
+            <span class="spec-key"><i class="fas fa-weight-hanging"></i> Capacity</span>
+            <span class="spec-val">{{capacity}}</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key"><i class="fas fa-ruler-horizontal"></i> Span / Reach</span>
+            <span class="spec-val">{{span}}</span>
+          </div>
+        </div>
+        <div class="product-card-footer">
+          <span class="card-link">View Full Details <i class="fas fa-arrow-right"></i></span>
+          <span class="card-quote-link"><i class="fas fa-file-alt"></i> Request Quote</span>
+        </div>
+      </a>
+      {{/each}}
+    </div>
+    {{else}}
+    <div class="empty-state">
+      <i class="fas fa-search"></i>
+      <h3>No products found in this category</h3>
+      <a href="/products" class="btn btn-primary">View All Products</a>
+    </div>
+    {{/if}}
+  </div>
+</section>
+
+<!-- Standards Section -->
+<section class="standards-section">
+  <div class="container">
+    <div class="standards-inner">
+      <div class="standards-text">
+        <h2>Built to Indian Standards</h2>
+        <p>All our cranes are manufactured in strict compliance with Bureau of Indian Standards (BIS) codes, ensuring safety, reliability, and quality you can trust.</p>
+      </div>
+      <div class="standards-grid">
+        <div class="standard-card">
+          <div class="standard-code">IS 807</div>
+          <p>Code of Practice for Design, Manufacture, Erection & Testing (Structural Portion) of Cranes & Hoists</p>
+        </div>
+        <div class="standard-card">
+          <div class="standard-code">IS 3177</div>
+          <p>Code of Practice for Electric Overhead Travelling Cranes & Gantry Cranes</p>
+        </div>
+        <div class="standard-card">
+          <div class="standard-code">IS 4137</div>
+          <p>Code of Practice for Design of Steel Mill Duty Cranes</p>
+        </div>
+        <div class="standard-card">
+          <div class="standard-code">ISO 9001</div>
+          <p>Quality Management System certified for consistent manufacturing standards</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Band -->
+<section class="cta-band">
+  <div class="container">
+    <div class="cta-band-inner">
+      <div class="cta-band-text">
+        <h2>Can't Find What You Need?</h2>
+        <p>We design and manufacture custom cranes to your exact specifications. Talk to our engineers.</p>
+      </div>
+      <div class="cta-band-actions">
+        <a href="/get-quote" class="btn btn-primary btn-lg">Get Custom Quote</a>
+        <a href="/contact" class="btn btn-ghost btn-lg">Contact Engineers</a>
+      </div>
+    </div>
+  </div>
+</section>

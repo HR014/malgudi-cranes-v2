@@ -1,0 +1,152 @@
+<!-- Page Header -->
+<section class="page-header page-header-product">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="/">Home</a>
+      <i class="fas fa-chevron-right"></i>
+      <a href="/products">Products</a>
+      <i class="fas fa-chevron-right"></i>
+      <span>{{product.name}}</span>
+    </div>
+  </div>
+</section>
+
+<!-- Product Detail -->
+<section class="product-detail-section">
+  <div class="container">
+    <div class="product-detail-grid">
+
+      <!-- Left: Visual -->
+      <div class="product-detail-visual">
+        <div class="product-visual-card">
+          <div class="product-visual-icon">{{product.icon}}</div>
+          <div class="product-visual-category">{{product.category}}</div>
+          {{#if product.badge}}
+          <span class="product-badge product-badge-lg">{{product.badge}}</span>
+          {{/if}}
+        </div>
+
+        <!-- Spec Summary Card -->
+        <div class="spec-summary-card">
+          <h4><i class="fas fa-tachometer-alt"></i> Technical Specifications</h4>
+          <div class="spec-summary-grid">
+            <div class="spec-summary-item">
+              <span class="ss-label">Lifting Capacity</span>
+              <span class="ss-value">{{product.capacity}}</span>
+            </div>
+            <div class="spec-summary-item">
+              <span class="ss-label">Span / Reach</span>
+              <span class="ss-value">{{product.span}}</span>
+            </div>
+            <div class="spec-summary-item">
+              <span class="ss-label">Standards</span>
+              <span class="ss-value">IS 807, IS 3177</span>
+            </div>
+            <div class="spec-summary-item">
+              <span class="ss-label">Certification</span>
+              <span class="ss-value">ISO 9001:2015</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Quote Card -->
+        <div class="quick-quote-card">
+          <h4>Need a Quote?</h4>
+          <p>Get a customized quote for {{product.name}} tailored to your requirements.</p>
+          <a href="/get-quote?product={{product.id}}" class="btn btn-primary btn-block">
+            <i class="fas fa-file-invoice"></i> Request Quote
+          </a>
+          <a href="/contact" class="btn btn-outline btn-block mt-sm">
+            <i class="fas fa-phone"></i> Talk to Engineer
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Content -->
+      <div class="product-detail-content">
+        <div class="product-category-tag">{{product.category}}</div>
+        <h1>{{product.name}}</h1>
+        <p class="product-lead">{{product.description}}</p>
+
+        <!-- Key Features -->
+        <div class="features-block">
+          <h2><i class="fas fa-list-check"></i> Key Features & Specifications</h2>
+          <div class="features-grid">
+            {{#each product.features}}
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>{{this}}</span>
+            </div>
+            {{/each}}
+          </div>
+        </div>
+
+        <!-- Applications -->
+        <div class="applications-block">
+          <h2><i class="fas fa-industry"></i> Typical Applications</h2>
+          <div class="applications-grid">
+            <div class="app-tag"><i class="fas fa-cog"></i> Manufacturing Plants</div>
+            <div class="app-tag"><i class="fas fa-warehouse"></i> Warehouses</div>
+            <div class="app-tag"><i class="fas fa-ship"></i> Shipyards</div>
+            <div class="app-tag"><i class="fas fa-car"></i> Automobile Industry</div>
+            <div class="app-tag"><i class="fas fa-hammer"></i> Foundries</div>
+            <div class="app-tag"><i class="fas fa-bolt"></i> Power Plants</div>
+            <div class="app-tag"><i class="fas fa-flask"></i> Chemical Plants</div>
+            <div class="app-tag"><i class="fas fa-building"></i> Steel Mills</div>
+          </div>
+        </div>
+
+        <!-- Standards -->
+        <div class="standards-block">
+          <h2><i class="fas fa-certificate"></i> Compliance & Standards</h2>
+          <div class="standards-tags">
+            <span class="std-tag">IS 807-1963</span>
+            <span class="std-tag">IS 3177-1965</span>
+            <span class="std-tag">IS 4137</span>
+            <span class="std-tag">ISO 9001:2015</span>
+          </div>
+        </div>
+
+        <!-- CTA Row -->
+        <div class="product-cta-row">
+          <a href="/get-quote?product={{product.id}}" class="btn btn-primary btn-lg">
+            <i class="fas fa-file-invoice"></i> Get Free Quote
+          </a>
+          <a href="/contact" class="btn btn-outline btn-lg">
+            <i class="fas fa-envelope"></i> Send Enquiry
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Related Products -->
+{{#if relatedProducts.length}}
+<section class="related-products">
+  <div class="container">
+    <div class="section-header">
+      <h2>Related Products</h2>
+      <p>Explore other material handling solutions from Malgudi Cranes.</p>
+    </div>
+    <div class="products-grid">
+      {{#each relatedProducts}}
+      <a href="/products/{{slug}}" class="product-card">
+        <div class="product-card-header">
+          <span class="product-icon">{{icon}}</span>
+          {{#if badge}}<span class="product-badge">{{badge}}</span>{{/if}}
+        </div>
+        <div class="product-card-body">
+          <div class="product-category">{{category}}</div>
+          <h3>{{name}}</h3>
+          <p>{{description}}</p>
+        </div>
+        <div class="product-card-footer">
+          <span class="card-link">View Details <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </a>
+      {{/each}}
+    </div>
+  </div>
+</section>
+{{/if}}
